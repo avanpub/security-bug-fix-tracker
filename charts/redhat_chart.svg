@@ -26,54 +26,54 @@
 <line x1="1081.4" y1="150.0" x2="1081.4" y2="611.5" stroke="#b3b3b8" stroke-width="2" stroke-dasharray="2 3.5"/>
 <line x1="1130.4" y1="150.0" x2="1130.4" y2="611.5" stroke="#b3b3b8" stroke-width="2" stroke-dasharray="2 3.5"/>
 <line x1="1179.5" y1="150.0" x2="1179.5" y2="611.5" stroke="#b3b3b8" stroke-width="2" stroke-dasharray="2 3.5"/>
-<rect x="61.3" y="593.1" width="29.4" height="18.4" fill="#ee0000"/>
-<text x="76.0" y="590.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">136</text>
-<rect x="110.3" y="579.8" width="29.4" height="31.7" fill="#ee0000"/>
-<text x="125.1" y="577.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">234</text>
-<rect x="159.4" y="586.3" width="29.4" height="25.2" fill="#ee0000"/>
-<text x="174.1" y="583.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">186</text>
-<rect x="208.4" y="578.1" width="29.4" height="33.4" fill="#ee0000"/>
-<text x="223.1" y="575.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">246</text>
-<rect x="257.5" y="509.5" width="29.4" height="102.0" fill="#ee0000"/>
-<text x="272.2" y="507.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">752</text>
-<rect x="306.5" y="576.1" width="29.4" height="35.4" fill="#ee0000"/>
-<text x="321.2" y="573.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">261</text>
-<rect x="355.6" y="549.3" width="29.4" height="62.2" fill="#ee0000"/>
-<text x="370.3" y="546.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">459</text>
-<rect x="404.6" y="579.0" width="29.4" height="32.5" fill="#ee0000"/>
-<text x="419.3" y="576.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">240</text>
-<rect x="453.6" y="573.9" width="29.4" height="37.6" fill="#ee0000"/>
-<text x="468.4" y="571.4" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">277</text>
-<rect x="502.7" y="586.1" width="29.4" height="25.4" fill="#ee0000"/>
-<text x="517.4" y="583.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">187</text>
-<rect x="551.7" y="550.5" width="29.4" height="61.0" fill="#ee0000"/>
-<text x="566.4" y="548.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">450</text>
-<rect x="600.8" y="565.0" width="29.4" height="46.5" fill="#ee0000"/>
-<text x="615.5" y="562.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">343</text>
-<rect x="649.8" y="574.9" width="29.4" height="36.6" fill="#ee0000"/>
-<text x="664.5" y="572.4" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">270</text>
-<rect x="698.8" y="560.9" width="29.4" height="50.6" fill="#ee0000"/>
-<text x="713.6" y="558.4" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">373</text>
-<rect x="747.9" y="552.1" width="29.4" height="59.4" fill="#ee0000"/>
-<text x="762.6" y="549.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">438</text>
-<rect x="796.9" y="500.3" width="29.4" height="111.2" fill="#ee0000"/>
-<text x="811.6" y="497.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">820</text>
-<rect x="846.0" y="506.7" width="29.4" height="104.8" fill="#ee0000"/>
-<text x="860.7" y="504.2" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">773</text>
-<rect x="895.0" y="484.1" width="29.4" height="127.4" fill="#ee0000"/>
-<text x="909.7" y="481.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">940</text>
-<rect x="944.1" y="446.4" width="29.4" height="165.1" fill="#ee0000"/>
-<text x="958.8" y="443.9" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1218</text>
-<rect x="993.1" y="413.1" width="29.4" height="198.4" fill="#ee0000"/>
-<text x="1007.8" y="410.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1463</text>
-<rect x="1042.1" y="314.6" width="29.4" height="296.9" fill="#ee0000"/>
-<text x="1056.9" y="312.1" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2190</text>
-<rect x="1091.2" y="255.6" width="29.4" height="355.9" fill="#ee0000"/>
-<text x="1105.9" y="253.1" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2625</text>
+<rect x="61.3" y="594.0" width="29.4" height="17.5" fill="#ee0000"/>
+<text x="76.0" y="591.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">136</text>
+<rect x="110.3" y="581.4" width="29.4" height="30.1" fill="#ee0000"/>
+<text x="125.1" y="578.9" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">234</text>
+<rect x="159.4" y="587.6" width="29.4" height="23.9" fill="#ee0000"/>
+<text x="174.1" y="585.1" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">186</text>
+<rect x="208.4" y="579.8" width="29.4" height="31.7" fill="#ee0000"/>
+<text x="223.1" y="577.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">246</text>
+<rect x="257.5" y="514.7" width="29.4" height="96.8" fill="#ee0000"/>
+<text x="272.2" y="512.2" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">752</text>
+<rect x="306.5" y="577.9" width="29.4" height="33.6" fill="#ee0000"/>
+<text x="321.2" y="575.4" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">261</text>
+<rect x="355.6" y="552.4" width="29.4" height="59.1" fill="#ee0000"/>
+<text x="370.3" y="549.9" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">459</text>
+<rect x="404.6" y="580.6" width="29.4" height="30.9" fill="#ee0000"/>
+<text x="419.3" y="578.1" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">240</text>
+<rect x="453.6" y="575.8" width="29.4" height="35.7" fill="#ee0000"/>
+<text x="468.4" y="573.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">277</text>
+<rect x="502.7" y="587.4" width="29.4" height="24.1" fill="#ee0000"/>
+<text x="517.4" y="584.9" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">187</text>
+<rect x="551.7" y="553.6" width="29.4" height="57.9" fill="#ee0000"/>
+<text x="566.4" y="551.1" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">450</text>
+<rect x="600.8" y="567.3" width="29.4" height="44.2" fill="#ee0000"/>
+<text x="615.5" y="564.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">343</text>
+<rect x="649.8" y="576.7" width="29.4" height="34.8" fill="#ee0000"/>
+<text x="664.5" y="574.2" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">270</text>
+<rect x="698.8" y="563.5" width="29.4" height="48.0" fill="#ee0000"/>
+<text x="713.6" y="561.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">373</text>
+<rect x="747.9" y="555.1" width="29.4" height="56.4" fill="#ee0000"/>
+<text x="762.6" y="552.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">438</text>
+<rect x="796.9" y="505.9" width="29.4" height="105.6" fill="#ee0000"/>
+<text x="811.6" y="503.4" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">820</text>
+<rect x="846.0" y="512.0" width="29.4" height="99.5" fill="#ee0000"/>
+<text x="860.7" y="509.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">773</text>
+<rect x="895.0" y="490.5" width="29.4" height="121.0" fill="#ee0000"/>
+<text x="909.7" y="488.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">940</text>
+<rect x="944.1" y="455.1" width="29.4" height="156.4" fill="#ee0000"/>
+<text x="958.8" y="452.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1215</text>
+<rect x="993.1" y="423.1" width="29.4" height="188.4" fill="#ee0000"/>
+<text x="1007.8" y="420.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1463</text>
+<rect x="1042.1" y="329.5" width="29.4" height="282.0" fill="#ee0000"/>
+<text x="1056.9" y="327.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2190</text>
+<rect x="1091.2" y="273.5" width="29.4" height="338.0" fill="#ee0000"/>
+<text x="1105.9" y="271.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2625</text>
 <rect x="1140.2" y="200.0" width="29.4" height="411.5" fill="#ee0000"/>
-<text x="1154.9" y="197.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">3035</text>
-<rect x="1189.3" y="588.5" width="29.4" height="23.0" fill="#ee0000" opacity="0.35"/><rect x="1189.3" y="588.5" width="29.4" height="23.0" fill="url(#stripes)"/>
-<text x="1204.0" y="586.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">170*</text>
+<text x="1154.9" y="197.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">3196</text>
+<rect x="1189.3" y="538.9" width="29.4" height="72.6" fill="#ee0000" opacity="0.35"/><rect x="1189.3" y="538.9" width="29.4" height="72.6" fill="url(#stripes)"/>
+<text x="1204.0" y="536.4" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">564*</text>
 <text x="76.0" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">JAN</text>
 <text x="76.0" y="665" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">2025</text>
 <text x="125.1" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">FEB</text>
@@ -123,6 +123,6 @@
 <text x="1204.0" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">DEC</text>
 <text x="1204.0" y="665" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">2026</text>
 <text x="53.0" y="88.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="45" font-weight="700" fill="#151515">Red Hat Security Fixes (CVEs) by Month</text>
-<text x="53.0" y="127.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#4d4d4d">Red Hat Security Data API (CSAF) · Data through Dec 1, 2026</text>
+<text x="53.0" y="127.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#4d4d4d">Red Hat Security Data API (CSAF) · Data through Dec 3, 2026</text>
 <text x="1228.5" y="700" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#b3b3b8">* current month, still in progress</text>
 </svg>
