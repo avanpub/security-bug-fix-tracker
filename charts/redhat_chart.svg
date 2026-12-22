@@ -28,10 +28,10 @@
 <line x1="1179.5" y1="150.0" x2="1179.5" y2="611.5" stroke="#b3b3b8" stroke-width="2" stroke-dasharray="2 3.5"/>
 <rect x="61.3" y="594.8" width="29.4" height="16.7" fill="#ee0000"/>
 <text x="76.0" y="592.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">136</text>
-<rect x="110.3" y="582.7" width="29.4" height="28.8" fill="#ee0000"/>
-<text x="125.1" y="580.2" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">234</text>
-<rect x="159.4" y="588.6" width="29.4" height="22.9" fill="#ee0000"/>
-<text x="174.1" y="586.1" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">186</text>
+<rect x="110.3" y="582.8" width="29.4" height="28.7" fill="#ee0000"/>
+<text x="125.1" y="580.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">234</text>
+<rect x="159.4" y="588.7" width="29.4" height="22.8" fill="#ee0000"/>
+<text x="174.1" y="586.2" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">186</text>
 <rect x="208.4" y="581.3" width="29.4" height="30.2" fill="#ee0000"/>
 <text x="223.1" y="578.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">246</text>
 <rect x="257.5" y="519.0" width="29.4" height="92.5" fill="#ee0000"/>
@@ -62,18 +62,18 @@
 <text x="860.7" y="514.0" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">773</text>
 <rect x="895.0" y="496.0" width="29.4" height="115.5" fill="#ee0000"/>
 <text x="909.7" y="493.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">940</text>
-<rect x="944.1" y="462.2" width="29.4" height="149.3" fill="#ee0000"/>
-<text x="958.8" y="459.7" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1215</text>
-<rect x="993.1" y="431.7" width="29.4" height="179.8" fill="#ee0000"/>
-<text x="1007.8" y="429.2" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1463</text>
-<rect x="1042.1" y="342.3" width="29.4" height="269.2" fill="#ee0000"/>
-<text x="1056.9" y="339.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2191</text>
-<rect x="1091.2" y="288.1" width="29.4" height="323.4" fill="#ee0000"/>
-<text x="1105.9" y="285.6" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2632</text>
+<rect x="944.1" y="462.3" width="29.4" height="149.2" fill="#ee0000"/>
+<text x="958.8" y="459.8" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1215</text>
+<rect x="993.1" y="431.8" width="29.4" height="179.7" fill="#ee0000"/>
+<text x="1007.8" y="429.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">1463</text>
+<rect x="1042.1" y="342.4" width="29.4" height="269.1" fill="#ee0000"/>
+<text x="1056.9" y="339.9" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2191</text>
+<rect x="1091.2" y="288.2" width="29.4" height="323.3" fill="#ee0000"/>
+<text x="1105.9" y="285.7" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2632</text>
 <rect x="1140.2" y="200.0" width="29.4" height="411.5" fill="#ee0000"/>
-<text x="1154.9" y="197.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">3349</text>
-<rect x="1189.3" y="302.8" width="29.4" height="308.7" fill="#ee0000" opacity="0.35"/><rect x="1189.3" y="302.8" width="29.4" height="308.7" fill="url(#stripes)"/>
-<text x="1204.0" y="300.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2512*</text>
+<text x="1154.9" y="197.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">3350</text>
+<rect x="1189.3" y="275.8" width="29.4" height="335.7" fill="#ee0000" opacity="0.35"/><rect x="1189.3" y="275.8" width="29.4" height="335.7" fill="url(#stripes)"/>
+<text x="1204.0" y="273.3" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.1" font-weight="600" fill="#151515">2733*</text>
 <text x="76.0" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">JAN</text>
 <text x="76.0" y="665" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">2025</text>
 <text x="125.1" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">FEB</text>
@@ -123,6 +123,6 @@
 <text x="1204.0" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">DEC</text>
 <text x="1204.0" y="665" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19.6" fill="#b3b3b8">2026</text>
 <text x="53.0" y="88.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="45" font-weight="700" fill="#151515">Red Hat Security Fixes (CVEs) by Month</text>
-<text x="53.0" y="127.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#4d4d4d">Red Hat Security Data API (CSAF) · Data through Dec 21, 2026</text>
+<text x="53.0" y="127.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#4d4d4d">Red Hat Security Data API (CSAF) · Data through Dec 22, 2026</text>
 <text x="1228.5" y="700" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#b3b3b8">* current month, still in progress</text>
 </svg>
