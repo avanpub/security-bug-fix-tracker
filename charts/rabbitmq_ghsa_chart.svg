@@ -128,6 +128,6 @@
 <text x="1205.0" y="635" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.8" fill="#3d444d">JAN</text>
 <text x="1205.0" y="665" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.8" fill="#3d444d">2027</text>
 <text x="53.0" y="88.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="45" font-weight="700" fill="#f0f6fc">RabbitMQ GitHub Advisories by Month</text>
-<text x="53.0" y="127.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#9198a1">Affecting project packages · Data through Jan 1, 2027</text>
+<text x="53.0" y="127.0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#9198a1">Affecting project packages · Data through Jan 2, 2027</text>
 <text x="1228.5" y="700" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#3d444d">* current month, still in progress</text>
 </svg>
